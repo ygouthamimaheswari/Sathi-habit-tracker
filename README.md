@@ -63,9 +63,3 @@ You need an AWS account and a browser. Use the same AWS Region for every step.
 
 Delete the app in Amplify, then the `sathi-app` stack in CloudFormation. The DynamoDB table is kept on purpose, so that data isn't lost by accident. Delete it separately in DynamoDB.
 
-<<<<<<< HEAD
----
-
-*This is a learning project. The code was written with the help of Claude, an AI assistant.*
-=======
->>>>>>> b0a4996102380038200c10f0cec662c27634d4b3
